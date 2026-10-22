@@ -29,6 +29,6 @@ myapp: # This comment will show up as the description of the environ
 
 ## Quick links
 
-- [Features](./Features)
-- [Sources](./Sources)
-- [Outputs](./Outputs)
+*   [Features](./Features)
+*   [Sources](./Sources)
+*   [Outputs](./Outputs)
